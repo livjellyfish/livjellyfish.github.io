@@ -8,4 +8,4 @@ The homepage and about section are in `assets/portfolio/index.html`. The case st
 
 Preview the production source with `python3 -m http.server 8000 --directory assets/portfolio` and open `http://localhost:8000/`.
 
-The existing deployment workflow builds on pushes to `main` and publishes to `gh-pages`. Jekyll uses `assets/portfolio/` as its source directory. The original al-folio examples remain outside the published site.
+The deployment workflow checks the entry points on pull requests. On pushes to `main` that change the site, it publishes the contents of `assets/portfolio/` directly to `gh-pages`. The original al-folio examples remain outside the published site.
