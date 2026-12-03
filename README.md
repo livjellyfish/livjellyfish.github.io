@@ -4,7 +4,7 @@ A portfolio of work in soft robotics, aerospace, materials, and environmental se
 
 ## Editing the portfolio
 
-The homepage and about section are in `assets/portfolio/index.html`. The case studies are in `assets/portfolio/projects/index.html`. Photographs, local fonts and styles live in `assets/portfolio/assets/`. Keep project anchor IDs stable when updating a case study.
+The homepage and about section are in `assets/portfolio/index.html`. Each project has an editable `index.html` in its own folder under `assets/portfolio/projects/`. Open that file to add sections, figures, captions, or test results. The project directory is `assets/portfolio/projects/index.html`. Photographs, local fonts and styles live in `assets/portfolio/assets/`. Keep project anchor IDs stable when updating a case study.
 
 Preview the production source with `python3 -m http.server 8000 --directory assets/portfolio` and open `http://localhost:8000/`.
 

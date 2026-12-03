@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Project index · Olivia Hall</title>
-    <meta name="description" content="Design decisions, fabrication methods, and results from Olivia Hall’s engineering projects." />
+    <meta name="description" content="Explore Olivia Hall’s five engineering projects." />
     <link rel="canonical" href="https://livjellyfish.github.io/projects/" />
     <link rel="stylesheet" href="/assets/css/portfolio.css" />
   </head>
@@ -18,164 +18,37 @@
       </nav>
     </header>
     <main class="shell" id="main">
-      <div class="case-nav" id="index">
+      <header class="case-nav" id="index">
         <span class="meta eyebrow">Engineering portfolio</span>
         <h1>Project index</h1>
-        <div class="case-menu" aria-label="Jump to a project">
-          <a href="#gelatin-crawler">Gelatin crawler</a><a href="#design-build-fly">Design/Build/Fly</a><a href="#carbon-fiber">Carbon fiber</a
-          ><a href="#gecko">Gecko robot</a><a href="#galway-bay">Galway Bay</a>
-        </div>
+      </header>
+      <div class="directory">
+        <a id="gelatin-crawler" class="directory-row" href="/projects/gelatin-crawler/">
+          <span class="meta">Soft robotics · Summer 2026</span>
+          <span class="directory-title">Gelatin crawler</span>
+          <span>A soft robot that turns a cycle of inflation and deflation into a step forward.</span>
+        </a>
+        <a id="design-build-fly" class="directory-row" href="/projects/design-build-fly/">
+          <span class="meta">Aerospace · 2026–27 season</span>
+          <span class="directory-title">Design/Build/Fly</span>
+          <span>Designing a competition aircraft around the sensor it has to carry, tow, and recover.</span>
+        </a>
+        <a id="carbon-fiber" class="directory-row" href="/projects/carbon-fiber/">
+          <span class="meta">Materials research · Summer 2025</span>
+          <span class="directory-title">Carbon fiber desizing</span>
+          <span>Tracing unexpected variation in carbon fiber tests back to how the samples were prepared.</span>
+        </a>
+        <a id="gecko" class="directory-row" href="/projects/gecko/">
+          <span class="meta">Bio-inspired robotics · Fall 2026</span>
+          <span class="directory-title">Leopard gecko robot</span>
+          <span>A sprawling quadruped with an articulated, passive spine.</span>
+        </a>
+        <a id="galway-bay" class="directory-row" href="/projects/galway-bay/">
+          <span class="meta">Environmental sensing · Spring 2025</span>
+          <span class="directory-title">Galway Bay currents</span>
+          <span>Using tidal flow to plan underwater vehicle coverage.</span>
+        </a>
       </div>
-      <article class="case" id="gelatin-crawler">
-        <header class="case-head">
-          <div>
-            <span class="meta">Soft robotics · Summer 2026</span>
-            <h2>Gelatin crawler</h2>
-          </div>
-          <p>Undergraduate researcher<br />Harvard Microrobotics Laboratory</p>
-        </header>
-        <div class="case-columns">
-          <figure class="case-figure">
-            <img src="/assets/images/molds.webp" alt="Four printed mold and core components for casting a corrugated bellows." loading="lazy" />
-            <figcaption>Tooling for casting the gelatin bellows. From our Harvard REU poster with Lauryn Whiteside and Robert J. Wood.</figcaption>
-          </figure>
-          <div class="case-content">
-            <h3>Building for a one-way trip</h3>
-            <p>
-              If a sensor robot enters terrain where retrieval is impractical, what should its body be made of? I explored gelatin as the working
-              material for an earthworm-inspired crawler. Pressurized air extends the bellows, and directional friction gives the feet different
-              amounts of grip as the body extends and contracts.
-            </p>
-            <h3>What changed at the bench</h3>
-            <p>
-              My first molds produced two halves that had to be aligned and joined along their length. A slight misalignment made that seam a weak
-              point. I tried a collapsible core and a dissolvable ABS core so I could cast the corrugated body in one piece.
-            </p>
-            <div class="stat"><strong>21 cm</strong><span>Distance traveled in eight cycles by a roughly 10 cm prototype.</span></div>
-            <p>
-              I measured free extension and blocked force separately. Across the designs we tested, corrugation count was the strongest predictor of
-              extension, while wall thickness was the strongest predictor of blocked force.
-            </p>
-          </div>
-        </div>
-        <a class="back" href="#index">Back to project index</a>
-      </article>
-      <article class="case" id="design-build-fly">
-        <header class="case-head">
-          <div>
-            <span class="meta">Aerospace · 2026–27 season</span>
-            <h2>Design/Build/Fly</h2>
-          </div>
-          <p>Chief Design Engineer<br />Columbia University Airplane Club</p>
-        </header>
-        <div class="case-columns">
-          <figure class="case-figure air">
-            <img
-              src="/assets/images/aircraft-cad.webp"
-              alt="Three-quarter CAD view of Columbia’s proposed single-propeller aircraft."
-              loading="lazy"
-            />
-            <figcaption>
-              Columbia University Airplane Club’s preliminary aircraft concept for the 2027 competition. The flight-line photograph on the homepage
-              shows an earlier aircraft.
-            </figcaption>
-          </figure>
-          <div class="case-content">
-            <h3>One aircraft, competing demands</h3>
-            <p>
-              Our aircraft has to carry a packaged sensor on one mission and tow a sensor on another. A heavier payload can improve the score, but it
-              also changes the power the aircraft needs and the loads our structures must carry.
-            </p>
-            <h3>My role</h3>
-            <p>
-              As chief design engineer, I coordinate decisions across aerodynamics, structures, and electronics. I worked on sensitivity analyses to
-              connect payload choices with flight performance. Our proposal uses a six-foot, high-mounted wing and reserves space inside the
-              fiberglass fuselage for the recovery mechanism.
-            </p>
-            <p>
-              The current design question is how to integrate that mechanism while keeping the aircraft balanced across missions. This is the team’s
-              proposed competition configuration.
-            </p>
-          </div>
-        </div>
-        <a class="back" href="#index">Back to project index</a>
-      </article>
-      <article class="case" id="carbon-fiber">
-        <header class="case-head">
-          <div>
-            <span class="meta">Materials research · Summer 2025</span>
-            <h2>Carbon fiber desizing</h2>
-          </div>
-          <p>UROP researcher<br />Institute for Textile Technology, RWTH Aachen</p>
-        </header>
-        <div class="case-columns">
-          <figure class="case-figure fiber">
-            <img
-              src="/assets/images/fiber-poster.webp"
-              alt="Olivia beside her poster on the characterization of sized and desized carbon fibers."
-              loading="lazy"
-            />
-            <figcaption>Presenting my work on sized and desized carbon fibers, conducted with Basak Belgücan.</figcaption>
-          </figure>
-          <div class="case-content">
-            <h3>Finding the source of variation</h3>
-            <p>
-              Carbon fibers are manufactured with a surface coating called sizing. I studied what happened when we removed that coating, a question
-              relevant to evaluating fibers for reuse.
-            </p>
-            <p>
-              I compared samples using microscopy, tensile testing, thermogravimetric analysis, and infrared spectroscopy. When results varied between
-              specimens, I traced part of the variation to the desizing process and repeated the work with fresh samples. Sample preparation itself
-              had become an experimental variable.
-            </p>
-          </div>
-        </div>
-        <a class="back" href="#index">Back to project index</a>
-      </article>
-      <article class="case case-short" id="gecko">
-        <header class="case-head">
-          <div>
-            <span class="meta">Bio-inspired robotics · Fall 2026</span>
-            <h2>Leopard gecko robot</h2>
-          </div>
-          <p>Robotics Studio<br />Columbia University</p>
-        </header>
-        <div class="case-content">
-          <h3>How much movement can the body supply?</h3>
-          <p>
-            Our team is building a sprawling quadruped with two actuated joints per leg and a passive, flexible spine. I worked on 3D-printed leg
-            links, interlocking spine segments, and the placement of hip modules. The mechanical challenge is to leave the torso free to bend while
-            keeping joint axes aligned and wiring clear of the moving legs.
-          </p>
-          <p>
-            The design uses eight smart servos and a Raspberry Pi. The question I want to test is how the spine changes the motion of the feet during
-            the same commanded gait.
-          </p>
-        </div>
-        <a class="back" href="#index">Back to project index</a>
-      </article>
-      <article class="case case-short" id="galway-bay">
-        <header class="case-head">
-          <div>
-            <span class="meta">Environmental sensing · Spring 2025</span>
-            <h2>Galway Bay currents</h2>
-          </div>
-          <p>Underwater vehicle planning<br />University College Dublin</p>
-        </header>
-        <div class="case-content">
-          <h3>Where should a vehicle enter the water?</h3>
-          <p>
-            An autonomous underwater vehicle has a finite battery, and the water continues to move while it samples. I used MATLAB to study a
-            two-dimensional flow model of Galway Bay and compare candidate starting locations.
-          </p>
-          <p>
-            I computed finite-time Lyapunov exponent fields to identify regions where nearby trajectories separate. Those structures helped me reason
-            about which release locations might carry a vehicle into new water and which might keep it circulating in an eddy. The project evaluated
-            coverage in simulation.
-          </p>
-        </div>
-        <a class="back" href="#index">Back to project index</a>
-      </article>
     </main>
     <footer class="footer-inner shell"><a href="/">Olivia Hall · Home</a><a href="https://github.com/livjellyfish">Find me on GitHub</a></footer>
   </body>
